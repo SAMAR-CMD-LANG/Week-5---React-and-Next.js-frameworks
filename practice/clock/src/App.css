@@ -1,0 +1,26 @@
+body{
+  background-image: url("./assets/pexels-zaksheuskaya-709412-1616403.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+  margin: 0;
+  display: flex;
+  min-height: 100vh;
+  justify-content: center;
+  align-items: center;
+
+}
+.clock-container{
+     color: white;
+     font-size: 6rem;
+     font-weight: bold;
+     font-family: monospace;
+     text-shadow: 3px 3px 5px hsla(0, 0, 0, 0.65) ;
+     text-align: center;
+     backdrop-filter:blur(5px);
+     padding: 20px;
+     border: 5px solid purple;
+     border-radius: 12px;
+
+}

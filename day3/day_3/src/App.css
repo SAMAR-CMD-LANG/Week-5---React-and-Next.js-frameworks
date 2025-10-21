@@ -1,0 +1,29 @@
+body{
+  background: black;
+}
+.loader{
+  text-align: center;
+  color: antiquewhite;
+}
+.error{
+  text-align: center;
+  color: red;
+}
+.content{
+  color: black;
+  list-style: none;
+  border: 2px solid orange;
+  box-shadow: 5px 5px 10px rgba(255, 165, 0, 0.7);
+  border-radius: 5px ;
+  padding: 10px;
+  color: whitesmoke;
+  width: 200px;
+}
+.post-container{
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  overflow-x: hidden;
+  justify-content: center;
+
+}

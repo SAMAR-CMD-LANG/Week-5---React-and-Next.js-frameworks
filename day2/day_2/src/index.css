@@ -1,0 +1,95 @@
+body{
+  background-color: black;
+}
+.to-do-list{
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+  margin-top: 100px;
+
+}
+h1{
+  font-size: 4rem;
+  color: white;
+
+}
+button{
+  font-size: 1.7rem;
+  font-weight: bold;
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition:background-color 0.3s ease;
+
+}
+button:hover{
+ transform: scale(1.01);
+}
+.add-btn{
+  background-color: green;
+  margin-left: 8px;
+
+}
+.add-btn:hover{
+  background-color: rgb(21, 136, 21);
+}
+.del-btn{
+  background-color: rgb(149, 2, 2);
+  color: azure;
+  padding: 8px 12px;
+  font-size: 1.4rem;
+  margin-left: 10px;
+
+}
+.del-btn:hover{
+  background-color: rgb(103, 2, 2);
+}
+.move-btn{
+  background-color: rgb(9, 125, 213);
+  padding: 8px 12px;
+  font-size: 1.4rem;
+  margin-left: 10px;
+
+}
+.del-btn:hover{
+  background-color: rgb(6, 147, 255);;
+}
+input[type="text"]{
+  font-size: 1.6rem;
+  padding: 10px;
+  border: 2px soild grey;
+  border-radius: 5px;
+  color: rgba(0, 0, 0, 0.616);
+}
+ol{
+  padding: 0;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+
+}
+li{
+  font-size: 2 rem;
+  font-weight: bold;
+  padding: 15px;
+  background-color: white;
+  margin-bottom: 10px;
+  border: 3px solid black;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  color: black;
+  max-width:100%;
+
+}
+.text{
+  flex-grow: 1;
+  flex-shrink: 1;
+  flex-basis:0 ;
+}
+.total{
+  color:white;
+  font-size: 1.5em;
+}

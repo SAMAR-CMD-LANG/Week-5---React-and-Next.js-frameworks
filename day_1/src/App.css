@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  min-height: 100 vh;
+}
+.route{
+  min-height: 100vh;
+}
+.header, .footer {
+  background-color: #342828;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+.btn {
+  background-color: #61dafb;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  width:fit-content;
+
+
+}
+
+.btn:hover {
+  background-color: #21a1f1;
+}
+.route{
+  display: flex;
+  flex-direction: column;
+
+
+}
+.main{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  flex-grow: 1;
+  max-height: 70vh;
+  
+}

@@ -1,0 +1,74 @@
+.createContainer {
+  max-width: 600px;
+  margin: 60px auto;
+  padding: 30px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.createContainer h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+  font-size: 28px;
+  font-weight: 600;
+}
+
+.postError {
+  color: #ff4d4d;
+  background: #ffe6e6;
+  padding: 10px;
+  border-radius: 6px;
+  margin-bottom: 10px;
+  text-align: center;
+  font-size: 14px;
+}
+
+.createForm {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.createForm input,
+.createForm textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+  outline: none;
+  transition: 0.2s;
+}
+
+.createForm input:focus,
+.createForm textarea:focus {
+  border-color: #0070f3;
+  box-shadow: 0px 0px 6px rgba(0, 118, 255, 0.3);
+}
+
+.createForm textarea {
+  height: 120px;
+  resize: vertical;
+}
+
+.createForm button {
+  padding: 12px;
+  background: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.createForm button:hover {
+  background: #005fcc;
+}
+
+.createForm button:disabled {
+  background: #9dbce4;
+  cursor: not-allowed;
+}

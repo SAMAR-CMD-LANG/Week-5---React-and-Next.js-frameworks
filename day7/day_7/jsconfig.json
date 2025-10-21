@@ -1,0 +1,8 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",       // important: base directory for all paths
+    "paths": {
+      "@/*": ["src/*"]    // '@' now maps to your src folder
+    }
+  }
+}

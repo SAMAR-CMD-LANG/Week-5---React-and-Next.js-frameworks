@@ -1,0 +1,28 @@
+body{
+    background-color: palevioletred;
+    margin: 0;
+    padding: 0;
+}
+.profileContainer {
+  max-width: 450px;
+  margin: 80px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+.profileHeader {
+  text-align: center;
+  font-size: 26px;
+  color: #1f2937;
+  margin-bottom: 20px;
+}
+
+.profileLoad {
+  text-align: center;
+  font-size: 20px;
+  margin-top: 150px;
+  color: #3b82f6;
+}

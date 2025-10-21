@@ -1,0 +1,37 @@
+.signupContainer {
+  background-color: lightblue;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.regForm {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 300px;
+}
+
+.regInput {
+  width: 80%;
+  padding: 10px;
+  margin-top: 10px;
+  margin: 20px;
+}
+.regInput:focus{
+    border: 1px solid darkblue;
+}
+
+.regBtn {
+  margin: 15px auto;
+  width: 80%;
+  padding: 10px;
+  background: blue;
+  color: white;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  border-radius: 8px;
+}
